@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+.env
+
+data/*
+!data/.gitkeep
+
+chroma_db/
+vectorstore/
+*.sqlite3
+*.db
